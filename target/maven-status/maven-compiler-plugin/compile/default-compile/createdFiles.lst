@@ -1,0 +1,8 @@
+panama\model\Game.class
+panama\view\GameView.class
+panama\view\MenuView.class
+panama\data\HistoryManager.class
+panama\model\Die.class
+panama\view\HistoryView.class
+panama\view\SoundPlayer.class
+panama\Panama.class
